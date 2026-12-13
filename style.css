@@ -431,3 +431,7 @@ section{scroll-margin-top:90px}
   .sec-lede{font-size:16px}
   .contact-inner{border-radius:22px}
 }
+
+/* Screenshot framing */
+.case-fig{position:relative;border:1px solid rgba(16,27,51,.10);border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 24px 50px -34px rgba(16,27,51,.45)}
+.case-fig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top center}
