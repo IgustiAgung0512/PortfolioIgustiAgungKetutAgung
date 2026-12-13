@@ -1,1841 +1,435 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
-
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portfolio I Gusti Agung Ketut Agung, S.Kom — HR & Admin Finance dan Front End Developer, berdomisili di Bali.">
-    <meta name="author" content="I Gusti Agung Ketut Agung, S.Kom">
-    <meta name="theme-color" content="#2563eb">
-    <link rel="canonical" href="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/">
-
-    <title>Portfolio - I Gusti Agung Ketut Agung, S.Kom | HR & Admin Finance | Front End Developer</title>
-
-    <!-- Favicon & App Icons (Theme Matching: Royal Blue #2563eb & Gold #f59e0b Monogram) -->
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2">
-    <link rel="alternate icon" type="image/svg+xml" href="assets/favicon.svg?v=2">
-    <link rel="apple-touch-icon" href="assets/favicon.svg?v=2">
-    <link rel="manifest" href="manifest.json">
-
-    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/">
-    <meta property="og:title" content="Portfolio - I Gusti Agung Ketut Agung, S.Kom | HR & Admin Finance | Front End Developer">
-    <meta property="og:description"
-        content="Sarjana Sistem Informasi (Cumlaude). HR & Admin Finance dan Front End Developer, berdomisili di Bali.">
-    <meta property="og:image"
-        content="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/assets/WebPortfolio.webp">
-    <meta property="og:locale" content="id_ID">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/">
-    <meta name="twitter:title" content="Portfolio - I Gusti Agung Ketut Agung, S.Kom | HR & Admin Finance | Front End Developer">
-    <meta name="twitter:description"
-        content="Sarjana Sistem Informasi (Cumlaude). HR & Admin Finance dan Front End Developer, berdomisili di Bali.">
-    <meta name="twitter:image"
-        content="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/assets/WebPortfolio.webp">
-
-    <!-- Structured Data (Schema.org JSON-LD) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "I Gusti Agung Ketut Agung, S.Kom",
-      "honorificSuffix": "S.Kom",
-      "url": "https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/",
-      "jobTitle": ["HR & Admin Finance", "Front End Developer"],
-      "description": "Sarjana Sistem Informasi (Cumlaude). HR & Admin Finance dan Front End Developer, berdomisili di Bali.",
-      "image": "https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/assets/hero-photo-1.webp",
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Universitas Putra Indonesia YPTK Padang"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Jimbaran",
-        "addressRegion": "Bali",
-        "addressCountry": "ID"
-      },
-      "sameAs": [
-        "https://github.com/IgustiAgung0512",
-        "https://linkedin.com/in/i-gusti-agung-ketut-agung",
-        "https://www.instagram.com/gusti_agung29"
-      ]
-    }
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="preload" as="image" href="assets/hero-photo-1.webp">
-
-    <link rel="stylesheet" href="tailwind.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="game-ui.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Gusti Agung Ketut Agung — HR &amp; Admin Finance, Front End Developer</title>
+<meta name="description" content="Portofolio I Gusti Agung Ketut Agung: administrasi SDM dan keuangan, plus pengembangan web. Sarjana Sistem Informasi (IPK 3,68, Cumlaude), Jimbaran, Bali.">
+<link rel="canonical" href="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="I Gusti Agung Ketut Agung — HR &amp; Admin Finance, Front End Developer">
+<meta property="og:description" content="Administrasi SDM dan keuangan yang rapi, plus antarmuka web yang enak dipakai.">
+<meta property="og:url" content="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/">
+<meta property="og:image" content="assets/cases/gympulse.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "I Gusti Agung Ketut Agung",
+  "jobTitle": "HR & Admin Finance, Front End Developer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Jimbaran", "addressRegion": "Bali", "addressCountry": "ID" },
+  "alumniOf": "Universitas Putra Indonesia YPTK Padang",
+  "url": "https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/",
+  "sameAs": ["https://github.com/IgustiAgung0512", "https://linkedin.com/in/i-gusti-agung-ketut-agung-160415269"]
+}
+</script>
 </head>
-
-<body class="bg-white text-slate-900 font-['Poppins'] overflow-x-hidden">
-
-    <div id="scroll-progress" role="progressbar" aria-label="Indikator membaca halaman" aria-valuemin="0"
-        aria-valuemax="100"></div>
-
-    <header id="main-header"
-        class="fixed w-full top-0 z-50 transition-all duration-300 py-3 md:py-4 bg-white/95 backdrop-blur-md border-b border-slate-100">
-        <nav class="container mx-auto px-4 sm:px-6 flex justify-between items-center" aria-label="Navigasi Utama">
-            <!-- Brand Name (Full Name on All Screen Sizes) -->
-            <a href="#home"
-                class="text-sm sm:text-lg md:text-2xl font-bold tracking-tight text-slate-900 no-underline flex items-center whitespace-nowrap min-w-0 pr-1">
-                <span>I Gusti Agung<span class="text-blue-600"> Ketut Agung</span><span
-                        class="text-[10px] sm:text-xs text-slate-400 font-medium ml-1">, S.Kom</span></span>
-            </a>
-
-            <!-- Desktop Menu -->
-            <div class="hidden md:flex items-center gap-6 lg:gap-8">
-                <ul class="flex items-center gap-5 lg:gap-7 list-none m-0 p-0 font-medium text-sm text-slate-700">
-                    <li><a href="#home" class="nav-link" data-i18n="nav_home">Home</a></li>
-                    <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
-                    <li><a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a></li>
-                    <li><a href="#certificates" class="nav-link" data-i18n="nav_certificates">Certificates</a></li>
-                    <li><a href="#project" class="nav-link" data-i18n="nav_project">Project</a></li>
-                </ul>
-
-                <div class="flex items-center gap-3 pl-2 border-l border-slate-200">
-                    <a href="#contact" class="nav-contact-btn">
-                        <span data-i18n="nav_contact">Contact</span>
-                        <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
-                    </a>
-                    <button type="button" onclick="toggleLanguage()" class="lang-switcher-btn"
-                        title="Ganti Bahasa / Switch Language" aria-label="Ganti Bahasa">
-                        <i class="fa-solid fa-globe text-blue-600 text-xs" aria-hidden="true"></i>
-                        <span class="lang-switcher-text font-bold">ID</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Mobile Menu Button & Language Switcher -->
-            <div class="flex items-center gap-2 md:hidden flex-shrink-0">
-                    <button type="button" onclick="toggleLanguage()" class="lang-switcher-btn"
-                    title="Ganti Bahasa / Switch Language" aria-label="Ganti Bahasa">
-                    <i class="fa-solid fa-globe text-blue-600 text-xs" aria-hidden="true"></i>
-                    <span class="lang-switcher-text font-bold">ID</span>
-                </button>
-                <button id="hamburger" type="button" aria-label="Buka menu navigasi" aria-expanded="false"
-                    aria-controls="mobile-menu" class="hamburger-btn">
-                    <span class="ham-bar"></span>
-                    <span class="ham-bar"></span>
-                    <span class="ham-bar"></span>
-                </button>
-            </div>
-        </nav>
-
-        <div id="mobile-menu" class="hidden">
-            <ul class="flex flex-col p-4 sm:p-6 space-y-2 list-none m-0">
-                <li><a href="#home" class="mobile-link"><span data-i18n="nav_home">Home</span> <i
-                            class="fa-solid fa-chevron-right text-xs text-slate-400" aria-hidden="true"></i></a></li>
-                <li><a href="#about" class="mobile-link"><span data-i18n="nav_about">About</span> <i
-                            class="fa-solid fa-chevron-right text-xs text-slate-400" aria-hidden="true"></i></a></li>
-                <li><a href="#experience" class="mobile-link"><span data-i18n="nav_experience">Experience</span> <i
-                            class="fa-solid fa-chevron-right text-xs text-slate-400" aria-hidden="true"></i></a></li>
-                <li><a href="#certificates" class="mobile-link"><span data-i18n="nav_certificates">Certificates</span>
-                        <i class="fa-solid fa-chevron-right text-xs text-slate-400" aria-hidden="true"></i></a></li>
-                <li><a href="#project" class="mobile-link"><span data-i18n="nav_project">Project</span> <i
-                            class="fa-solid fa-chevron-right text-xs text-slate-400" aria-hidden="true"></i></a></li>
-                <li><a href="#contact" class="mobile-link mobile-contact-btn">
-                        <span data-i18n="nav_contact">Contact</span>
-                        <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
-                    </a></li>
-            </ul>
-        </div>
-    </header>
-
-    <main id="main-content">
-        <section id="home"
-            class="relative min-h-screen flex flex-col justify-start md:justify-center pt-24 sm:pt-28 md:pt-32 pb-16 overflow-hidden bg-white">
-            <div class="absolute inset-0 z-0 pointer-events-none">
-                <div class="absolute -top-20 -left-20 w-[500px] h-[500px] bg-yellow-100/50 blur-[100px] rounded-full">
-                </div>
-                <div class="absolute top-1/2 -right-20 w-[400px] h-[400px] bg-blue-50/80 blur-[80px] rounded-full">
-                </div>
-            </div>
-
-            <div class="container mx-auto px-6 relative z-10 reveal">
-                <!-- 2 Column Hero Layout -->
-                <div class="flex flex-col md:flex-row items-center justify-between gap-10 lg:gap-14">
-                    <!-- Left Hero Text -->
-                    <div class="w-full md:w-7/12 space-y-6 text-center md:text-left">
-                        <div class="hero-badge-pill">
-                            <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse flex-shrink-0"></span>
-                            <p data-i18n="hero_badge">HR &amp; Admin Finance • Front End Developer</p>
-                        </div>
-
-                        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 leading-[1.25]">
-                            <span data-i18n="hero_greeting">Hi, I'm</span> <br class="md:hidden">
-                            <span id="hero-name"
-                                class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-yellow-500" data-i18n="hero_name">I Gusti Agung Ketut Agung, S.Kom</span><br>
-                            <span id="typing-text" class="text-2xl sm:text-3xl md:text-4xl text-slate-700"></span><span
-                                id="typing-cursor" class="typing-cursor" aria-hidden="true">|</span>
-                        </h1>
-                        <p class="text-slate-600 text-base md:text-lg max-w-xl mx-auto md:mx-0 leading-relaxed"
-                            data-i18n="hero_desc">
-                            Sarjana Sistem Informasi (Predikat Cumlaude) yang memadukan kompetensi pengembangan
-                            teknologi
-                            informasi, analisis sistem, serta administrasi operasional bisnis (SDM & Keuangan) untuk
-                            menciptakan solusi yang efisien dan berdampak nyata.
-                        </p>
-
-                        <div class="hero-btn-group">
-                            <a href="#experience" class="btn-hero-primary">
-                                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                                <span data-i18n="hero_btn_exp">Lihat Pengalaman</span>
-                            </a>
-                            <a href="assets/CV-I-Gusti-Agung-Ketut-Agung.pdf" download class="btn-hero-secondary">
-                                <i class="fa-solid fa-download" aria-hidden="true"></i>
-                                <span data-i18n="hero_btn_cv">Download CV (PDF)</span>
-                            </a>
-                        </div>
-
-                        <div class="hero-social-links">
-                            <a href="https://wa.me/6289524254219?text=Halo%20I%20Gusti%20Agung,%20saya%20tertarik%20untuk%20berdiskusi%20mengenai%20peluang%20kerja%20atau%20proyek."
-                                target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp"
-                                class="hero-social-btn wa" title="WhatsApp">
-                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512" target="_blank" rel="noopener noreferrer"
-                                aria-label="Kunjungi GitHub" class="hero-social-btn gh" title="GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                            </a>
-                            <a href="mailto:igustiagung00@gmail.com" aria-label="Kirim Email"
-                                class="hero-social-btn email" title="Email">
-                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://linkedin.com/in/i-gusti-agung-ketut-agung-160415269" target="_blank"
-                                rel="noopener noreferrer" aria-label="Kunjungi LinkedIn" class="hero-social-btn li"
-                                title="LinkedIn">
-                                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Right Hero Photo -->
-                    <div class="w-full md:w-5/12 flex justify-center" style="perspective: 1000px;">
-                        <div id="photo-container"
-                            class="relative group w-64 h-80 sm:w-72 sm:h-[400px] md:w-80 md:h-[440px] overflow-hidden rounded-3xl shadow-2xl ring-8 ring-white transition-all duration-300 cursor-pointer">
-                            <img id="img-1" src="assets/hero-photo-1.webp" width="467" height="700" fetchpriority="high"
-                                decoding="async" alt="Foto I Gusti Agung Ketut Agung"
-                                class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100 group-hover:opacity-0">
-                            <img id="img-2" src="assets/luck.webp" width="467" height="700" loading="lazy"
-                                decoding="async" alt="Foto I Gusti Agung Ketut Agung"
-                                class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 group-hover:opacity-100">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Key Impact Metrics Counter Bar (Full Width Center Alignment below 2 columns) -->
-                <div class="mt-14 md:mt-20">
-                    <div class="impact-metrics-grid">
-                        <div class="impact-metric-card">
-                            <div class="impact-metric-number">3.68</div>
-                            <p class="impact-metric-label" data-i18n="metric_gpa_label">IPK Cumlaude (S1 Sistem
-                                Informasi)</p>
-                        </div>
-                        <div class="impact-metric-card">
-                            <div class="impact-metric-number">10+</div>
-                            <p class="impact-metric-label" data-i18n="metric_projects_label">Proyek & Utility
-                                Terpublikasi</p>
-                        </div>
-                        <div class="impact-metric-card">
-                            <div class="impact-metric-number">100%</div>
-                            <p class="impact-metric-label" data-i18n="metric_audit_label">Akurasi Rekonsiliasi &
-                                Validasi Data</p>
-                        </div>
-                        <div class="impact-metric-card">
-                            <div class="impact-metric-number">3+</div>
-                            <p class="impact-metric-label" data-i18n="metric_certs_label">Sertifikasi IT & Bisnis
-                                Terverifikasi</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="py-24 relative bg-white border-t border-slate-100">
-            <div class="container mx-auto px-6 relative z-10 reveal">
-                <div class="flex flex-col md:flex-row items-center justify-center gap-12 lg:gap-20">
-
-                    <div class="w-full md:w-1/3 flex justify-center">
-                        <div class="relative group">
-                            <div
-                                class="absolute -top-4 -left-4 w-full h-full border-2 border-blue-400 rounded-3xl rotate-3 group-hover:rotate-0 transition-transform duration-500">
-                            </div>
-                            <div
-                                class="relative w-60 h-80 md:w-72 md:h-96 overflow-hidden rounded-3xl shadow-xl bg-white p-2">
-                                <img src="assets/luck.webp" width="467" height="700" loading="lazy" decoding="async"
-                                    alt="Foto About I Gusti Agung Ketut Agung"
-                                    class="w-full h-full object-cover rounded-2xl">
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="w-full md:w-2/3 space-y-6">
-                        <div class="inline-block px-4 py-1.5 bg-blue-50 rounded-full border border-blue-100">
-                            <p class="text-xs font-bold text-blue-600 uppercase tracking-widest"
-                                data-i18n="about_badge">About Me</p>
-                        </div>
-                        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-[1.2]">
-                            <span data-i18n="about_title_1">Solusi Terintegrasi:</span> <span class="text-blue-600"
-                                data-i18n="about_title_2">Teknologi Informasi</span> <span
-                                data-i18n="about_title_3">&</span> <span class="text-blue-600"
-                                data-i18n="about_title_4">Manajemen Bisnis</span>
-                        </h2>
-                        <p class="text-slate-600 text-base md:text-lg leading-relaxed" data-i18n="about_desc">
-                            Saya <strong>I Gusti Agung Ketut Agung, S.Kom</strong>, lulusan Sarjana Sistem Informasi
-                            dari <strong>Universitas Putra Indonesia YPTK Padang (IPK 3,68 — Predikat
-                                Cumlaude)</strong>. Saya memiliki spektrum keahlian yang fleksibel dan berorientasi
-                            hasil: mulai dari pengembangan website & analisis sistem, pengelolaan administrasi SDM (HR),
-                            pelaporan keuangan e-commerce multi-channel, hingga negosiasi kemitraan bisnis.
-                        </p>
-
-                        <!-- Academic Honors Card -->
-                        <div class="about-honors-card">
-                            <div class="about-honors-info">
-                                <div class="about-honors-icon">
-                                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-                                </div>
-                                <div>
-                                    <p class="font-bold text-slate-900 text-sm md:text-base" data-i18n="about_degree">S1
-                                        Sistem Informasi (IPK
-                                        3,68 — Cumlaude)</p>
-                                    <p class="text-slate-500 text-xs" data-i18n="about_univ">Universitas Putra Indonesia
-                                        YPTK Padang (2019 -
-                                        2023)</p>
-                                </div>
-                            </div>
-                            <div class="about-honors-badges">
-                                <span class="about-honor-pill">
-                                    <i class="fa-solid fa-award text-yellow-500" aria-hidden="true"></i> <span
-                                        data-i18n="about_scholarship">Beasiswa
-                                        Prestasi</span>
-                                </span>
-                                <span class="about-honor-pill">
-                                    <i class="fa-solid fa-trophy text-yellow-500" aria-hidden="true"></i> <span
-                                        data-i18n="about_rank">Juara Kelas
-                                        Sem 6, 2, 5</span>
-                                </span>
-                            </div>
-                        </div>
-
-                        <!-- 3-Column Structured Skills Cards -->
-                        <div class="about-skills-grid">
-
-                            <!-- Card 1: IT & Development -->
-                            <div class="about-skill-card">
-                                <div class="about-skill-card-header">
-                                    <i class="fa-solid fa-code text-blue-600 text-sm" aria-hidden="true"></i>
-                                    <span>IT & Development</span>
-                                </div>
-                                <div class="about-skill-badge-group">
-                                    <span class="about-badge"><i class="fa-brands fa-html5 text-[#E34F26]"></i>
-                                        HTML/CSS</span>
-                                    <span class="about-badge"><i class="fa-brands fa-js text-[#F7DF1E]"></i>
-                                        JavaScript</span>
-                                    <span class="about-badge"><i class="fa-solid fa-wind text-[#06B6D4]"></i>
-                                        Tailwind</span>
-                                    <span class="about-badge"><i class="fa-brands fa-laravel text-[#FF2D20]"></i> PHP &
-                                        Laravel</span>
-                                    <span class="about-badge"><i class="fa-brands fa-react text-[#61DAFB]"></i> React
-                                        JS</span>
-                                    <span class="about-badge"><i class="fa-solid fa-database text-blue-600"></i>
-                                        MySQL</span>
-                                    <span class="about-badge"><i
-                                            class="fa-solid fa-diagram-project text-indigo-600"></i> System
-                                        Analyst</span>
-                                </div>
-                            </div>
-
-                            <!-- Card 2: Business & Operations -->
-                            <div class="about-skill-card">
-                                <div class="about-skill-card-header">
-                                    <i class="fa-solid fa-briefcase text-emerald-600 text-sm" aria-hidden="true"></i>
-                                    <span>Business & Operations</span>
-                                </div>
-                                <div class="about-skill-badge-group">
-                                    <span class="about-badge"><i class="fa-solid fa-users-gear text-purple-600"></i>
-                                        Staff SDM / HR</span>
-                                    <span class="about-badge"><i
-                                            class="fa-solid fa-file-invoice-dollar text-emerald-600"></i> Finance
-                                        Report</span>
-                                    <span class="about-badge"><i class="fa-solid fa-cart-shopping text-orange-500"></i>
-                                        E-Commerce Admin</span>
-                                    <span class="about-badge"><i class="fa-solid fa-handshake text-blue-600"></i>
-                                        Business Partner</span>
-                                    <span class="about-badge"><i class="fa-solid fa-file-excel text-green-600"></i> MS
-                                        Excel (Data)</span>
-                                </div>
-                            </div>
-
-                            <!-- Card 3: Core Competencies -->
-                            <div class="about-skill-card">
-                                <div class="about-skill-card-header">
-                                    <i class="fa-solid fa-wand-magic-sparkles text-purple-600 text-sm"
-                                        aria-hidden="true"></i>
-                                    <span>Core Competencies</span>
-                                </div>
-                                <div class="about-skill-badge-group">
-                                    <span class="about-badge"><i class="fa-brands fa-figma text-[#F24E1E]"></i>
-                                        Figma</span>
-                                    <span class="about-badge"><i class="fa-brands fa-github text-slate-900"></i>
-                                        Git/GitHub</span>
-                                    <span class="about-badge"><i class="fa-solid fa-comments text-pink-500"></i>
-                                        Communication</span>
-                                    <span class="about-badge"><i class="fa-solid fa-lightbulb text-amber-500"></i>
-                                        Problem Solving</span>
-                                    <span class="about-badge"><i class="fa-solid fa-people-group text-cyan-600"></i>
-                                        Leadership</span>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION: EXPERIENCE & CAREER JOURNEY -->
-        <section id="services" class="dg-services">
-            <div class="dg-wrap reveal">
-                <div class="dg-head">
-                    <span class="dg-pill" data-i18n="svc_badge">Layanan</span>
-                    <h2 data-i18n="svc_title">Yang Bisa Saya Bantu</h2>
-                    <p class="dg-sub" data-i18n="svc_desc">Tiga bidang kerja utama saya.</p>
-                </div>
-                <div class="dg-grid">
-                    <div class="dg-service-card">
-                        <div class="dg-service-icon"><i class="fa-solid fa-users-gear" aria-hidden="true"></i></div>
-                        <h3 data-i18n="svc1_title">HR & Administrasi</h3>
-                        <p data-i18n="svc1_desc">Administrasi SDM dan operasional bisnis sehari-hari.</p>
-                    </div>
-                    <div class="dg-service-card">
-                        <div class="dg-service-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></div>
-                        <h3 data-i18n="svc2_title">Admin Keuangan</h3>
-                        <p data-i18n="svc2_desc">Pelaporan keuangan e-commerce multi-channel dan pengolahan data dengan MS Excel.</p>
-                    </div>
-                    <div class="dg-service-card">
-                        <div class="dg-service-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
-                        <h3 data-i18n="svc3_title">Front End Development</h3>
-                        <p data-i18n="svc3_desc">Website responsif dengan HTML/CSS, JavaScript, Tailwind, React JS, dan Laravel.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="py-24 bg-slate-50 relative border-t border-slate-200/60">
-            <div class="container mx-auto px-6 reveal">
-                <div class="text-center max-w-3xl mx-auto mb-16">
-                    <div class="inline-block px-4 py-1.5 bg-blue-100 rounded-full mb-3">
-                        <p class="text-xs font-bold text-blue-600 uppercase tracking-widest" data-i18n="exp_badge">
-                            Career Journey</p>
-                    </div>
-                    <h2 class="text-3xl md:text-5xl font-bold text-slate-900 leading-tight" data-i18n="exp_title">
-                        Pengalaman Kerja &
-                        Profesional</h2>
-                    <p class="text-slate-600 mt-4 text-base md:text-lg" data-i18n="exp_desc">Rekam jejak pengalaman
-                        nyata di bidang
-                        operasional SDM (HR), administrasi keuangan e-commerce, kemitraan bisnis, dan pengembangan
-                        sistem informasi.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-
-                                        <!-- Experience 1: HR & Admin Finance - PT. Arfadia Digital Indonesia (Indigo / Current Role) -->
-                    <div
-                        class="timeline-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden group">
-                        <div
-                            class="absolute top-0 right-0 w-32 h-32 exp-blob-indigo rounded-bl-full -z-0 group-hover:scale-110 transition-transform duration-500">
-                        </div>
-                        <div class="relative z-10 space-y-4">
-                            <div class="flex flex-wrap items-center justify-between gap-2">
-                                <span
-                                    class="px-3 py-1 exp-badge-indigo text-xs font-bold rounded-full uppercase tracking-wider">
-                                    <i class="fa-solid fa-briefcase mr-1"></i> <span data-i18n="exp5_badge">HR &amp; Finance</span>
-                                </span>
-                                <span class="experience-date-badge">
-                                    <i class="fa-solid fa-calendar-days text-indigo-600" aria-hidden="true"></i>
-                                    <span data-i18n="exp5_date">September 2026 - Sekarang</span>
-                                </span>
-                            </div>
-
-                            <div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 group-hover:text-indigo-600 transition-colors" data-i18n="exp5_role">
-                                    HR &amp; Admin Finance</h3>
-                                <p class="exp-company-indigo font-semibold text-sm">PT. Arfadia Digital Indonesia</p>
-                            </div>
-
-                            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b1">Menjalankan proses rekrutmen: mengundang kandidat, mendampingi interview bersama user, dan mendokumentasikan hasilnya.</span></li><li class="flex items-start gap-3"><span class="exp-bullet exp-bullet-indigo"></span><span data-i18n="exp5_b7">Berhasil merekrut anak magang dari luar negeri.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b8">Melakukan perhitungan gaji karyawan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b2">Mengelola data kehadiran dan data karyawan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b3">Merekap PKWT (perjanjian kerja waktu tertentu) karyawan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b4">Memeriksa kontrak kerja dan dokumen perusahaan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b5">Menangani pembuatan dan penagihan invoice yang berjalan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-indigo"></span>
-                                    <span data-i18n="exp5_b6">Membangun web tools internal untuk mempermudah pekerjaan HR dan keuangan.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience 2: Staff SDM (Purple / HR Theme) -->
-                    <div
-                        class="timeline-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden group">
-                        <div
-                            class="absolute top-0 right-0 w-32 h-32 exp-blob-purple rounded-bl-full -z-0 group-hover:scale-110 transition-transform duration-500">
-                        </div>
-                        <div class="relative z-10 space-y-4">
-                            <div class="flex flex-wrap items-center justify-between gap-2">
-                                <span
-                                    class="px-3 py-1 exp-badge-purple text-xs font-bold rounded-full uppercase tracking-wider">
-                                    <i class="fa-solid fa-users-gear mr-1"></i> HR & Operations
-                                </span>
-                                <span class="experience-date-badge">
-                                    <i class="fa-solid fa-calendar-days text-purple-600" aria-hidden="true"></i>
-                                    <span>Januari 2026 - Maret 2026</span>
-                                </span>
-                            </div>
-
-                            <div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 group-hover:text-purple-600 transition-colors">
-                                    Staff SDM</h3>
-                                <p class="exp-company-purple font-semibold text-sm">King Corporation</p>
-                            </div>
-
-                            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-purple"></span>
-                                    <span>Mengelola dan merekap seluruh berkas karyawan aktif, termasuk dokumen
-                                        administrasi dan pembaruan data personal.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-purple"></span>
-                                    <span>Merekap dan mengelola data pelamar melalui aplikasi lowongan kerja (Loker),
-                                        termasuk proses screening awal.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-purple"></span>
-                                    <span>Menyusun, mengatur, dan mengoordinasikan jadwal interview antara kandidat dan
-                                        user.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-purple"></span>
-                                    <span>Merekapitulasi absensi karyawan secara berkala sebagai dasar penggajian dan
-                                        evaluasi kehadiran.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-purple"></span>
-                                    <span>Menghitung dan merekap jam lembur karyawan sesuai ketentuan perusahaan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-purple"></span>
-                                    <span>Mengatur dan memantau kinerja operasional harian untuk memastikan efektivitas
-                                        dan kelancaran aktivitas perusahaan.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience 3: Admin Keuangan Freelance (Emerald / Finance Theme) -->
-                    <div
-                        class="timeline-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden group">
-                        <div
-                            class="absolute top-0 right-0 w-32 h-32 exp-blob-emerald rounded-bl-full -z-0 group-hover:scale-110 transition-transform duration-500">
-                        </div>
-                        <div class="relative z-10 space-y-4">
-                            <div class="flex flex-wrap items-center justify-between gap-2">
-                                <span
-                                    class="px-3 py-1 exp-badge-emerald text-xs font-bold rounded-full uppercase tracking-wider">
-                                    <i class="fa-solid fa-file-invoice-dollar mr-1"></i> Finance & E-Commerce
-                                </span>
-                                <span class="experience-date-badge">
-                                    <i class="fa-solid fa-calendar-days text-emerald-600" aria-hidden="true"></i>
-                                    <span>Juli 2025 - Sekarang</span>
-                                </span>
-                            </div>
-
-                            <div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">
-                                    Admin Keuangan (Freelance)</h3>
-                                <p class="exp-company-emerald font-semibold text-sm">Freelance</p>
-                            </div>
-
-                            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-emerald"></span>
-                                    <span>Membuat laporan mingguan omzet pada Shopee, Tokopedia, TikTok Shop, dan Lazada
-                                        untuk 4 cabang yang dikelola.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-emerald"></span>
-                                    <span>Menginput data penjualan per produk pada platform Shopee, Tokopedia, TikTok
-                                        Shop, dan Lazada menggunakan Excel.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-emerald"></span>
-                                    <span>Membuat laporan bulanan total omzet dan jumlah produk terjual untuk 4 cabang
-                                        yang dikelola.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience 4: Business Partner (Amber / Partnership Theme) -->
-                    <div
-                        class="timeline-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden group">
-                        <div
-                            class="absolute top-0 right-0 w-32 h-32 exp-blob-amber rounded-bl-full -z-0 group-hover:scale-110 transition-transform duration-500">
-                        </div>
-                        <div class="relative z-10 space-y-4">
-                            <div class="flex flex-wrap items-center justify-between gap-2">
-                                <span
-                                    class="px-3 py-1 exp-badge-amber text-xs font-bold rounded-full uppercase tracking-wider">
-                                    <i class="fa-solid fa-handshake mr-1"></i> Business Partnership
-                                </span>
-                                <span class="experience-date-badge">
-                                    <i class="fa-solid fa-calendar-days text-amber-600" aria-hidden="true"></i>
-                                    <span>Juli 2023 - Juni 2025</span>
-                                </span>
-                            </div>
-
-                            <div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 group-hover:text-amber-600 transition-colors">
-                                    Business Partner</h3>
-                                <p class="exp-company-amber font-semibold text-sm">PT. Amartha Micro Fintek</p>
-                            </div>
-
-                            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-amber"></span>
-                                    <span>Mendampingi dan melayani lebih dari 50 mitra PT Amartha Micro Fintek setiap
-                                        harinya.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-amber"></span>
-                                    <span>Berhasil merekrut lebih dari 100 mitra baru selama masa kerja.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-amber"></span>
-                                    <span>Meningkatkan kolaborasi antar mitra yang berdampak pada peningkatan pendapatan
-                                        dan efisiensi klien.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-amber"></span>
-                                    <span>Melakukan negosiasi untuk menciptakan kesepakatan yang saling
-                                        menguntungkan.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-amber"></span>
-                                    <span>Terlibat dalam evaluasi kinerja mitra dan memastikan implementasi solusi
-                                        keuangan yang optimal guna meningkatkan inklusi keuangan masyarakat.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Experience 5: SPK Developer (Royal Blue / Tech Theme) -->
-                    <div
-                        class="timeline-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl flex flex-col justify-between relative overflow-hidden group">
-                        <div
-                            class="absolute top-0 right-0 w-32 h-32 exp-blob-blue rounded-bl-full -z-0 group-hover:scale-110 transition-transform duration-500">
-                        </div>
-                        <div class="relative z-10 space-y-4">
-                            <div class="flex flex-wrap items-center justify-between gap-2">
-                                <span
-                                    class="px-3 py-1 exp-badge-blue text-xs font-bold rounded-full uppercase tracking-wider">
-                                    <i class="fa-solid fa-laptop-code mr-1"></i> System Development & IT
-                                </span>
-                                <span class="experience-date-badge">
-                                    <i class="fa-solid fa-calendar-days text-blue-600" aria-hidden="true"></i>
-                                    <span>Maret 2022 - Juni 2022</span>
-                                </span>
-                            </div>
-
-                            <div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">
-                                    Pengembang Sistem Pendukung Keputusan</h3>
-                                <p class="exp-company-blue font-semibold text-sm">Posyandu Kemboja VI</p>
-                            </div>
-
-                            <ul class="space-y-3 text-slate-600 text-sm leading-relaxed">
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-blue"></span>
-                                    <span>Bertanggung jawab atas pembuatan sistem pendukung keputusan gizi balita
-                                        berbasis web.</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-blue"></span>
-                                    <span>Menginput data wali balita (nama, alamat) dan data balita (nama, umur, jenis
-                                        kelamin, berat dan tinggi badan).</span>
-                                </li>
-                                <li class="flex items-start gap-3">
-                                    <span class="exp-bullet exp-bullet-blue"></span>
-                                    <span>Memastikan sistem yang dibangun berjalan dengan baik.</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION: CERTIFICATIONS & CREDENTIALS -->
-        <section id="certificates" class="py-24 bg-white relative border-t border-slate-100">
-            <div class="container mx-auto px-6 reveal">
-                <div class="text-center mb-16">
-                    <div class="inline-block px-5 py-2 bg-blue-100 rounded-full mb-4">
-                        <p class="text-sm font-bold text-blue-600 uppercase tracking-widest" data-i18n="cert_badge">
-                            Certifications &
-                            Credentials</p>
-                    </div>
-                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900" data-i18n="cert_title">Sertifikasi &
-                        Kredensial</h2>
-                    <p class="text-slate-600 mt-4 max-w-2xl mx-auto" data-i18n="cert_desc">Sertifikasi keahlian
-                        terverifikasi dan kredensial
-                        akademik resmi yang memperkuat kompetensi teknis dan profesional.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-                    <!-- Certificate 1: Harisenin.com Laravel -->
-                    <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col cursor-pointer"
-                        onclick="openCertModal('assets/Certificate_Coding_Camp_Laravel.jpg', 'Coding Camp Laravel Class', 'Harisenin.com (RISE)', 'Participant Certificate • PHP & Laravel MVC Backend', 'fa-brands fa-laravel', 'bg-red-600', 'assets/certificate-harisenin-laravel.pdf')">
-                        <div class="cert-preview-frame">
-                            <img src="assets/Certificate_Coding_Camp_Laravel.jpg" width="900" height="507"
-                                loading="lazy" decoding="async" alt="Sertifikat Coding Camp Laravel Class Harisenin">
-                            <div class="cert-badge-tag badge-verified">
-                                <i class="fa-solid fa-circle-check"></i> Verified
-                            </div>
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center gap-2 mb-2">
-                                    <span
-                                        class="w-6 h-6 rounded-lg bg-red-50 text-red-600 flex items-center justify-center text-xs">
-                                        <i class="fa-brands fa-laravel"></i>
-                                    </span>
-                                    <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Harisenin.com
-                                        (RISE)</span>
-                                </div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
-                                    Coding Camp Laravel Class</h3>
-                                <p class="text-slate-500 text-sm mb-4">Pelatihan intensif arsitektur MVC, pengembangan
-                                    backend PHP & Laravel, relasi database MySQL, dan RESTful API.</p>
-                            </div>
-                            <div class="cert-card-footer">
-                                <span class="text-slate-400 font-medium truncate max-w-[130px]"
-                                    title="Kezia B. Manege, M.Sc.">Kezia B. Manege, M.Sc.</span>
-                                <a href="assets/certificate-harisenin-laravel.pdf" target="_blank"
-                                    rel="noopener noreferrer" onclick="event.stopPropagation()"
-                                    class="btn-cert-action cert-btn-laravel" title="Buka Dokumen PDF Resmi di Tab Baru">
-                                    <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                                    <span>Buka PDF</span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 2: RevoU Intro to Software Engineering -->
-                    <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col cursor-pointer"
-                        onclick="openCertModal('assets/Sertifikat_Revou.jpg', 'Intro to Software Engineering', 'RevoU (PT Revolusi Cita Edukasi)', 'Credential ID: CCSE 050126-01-1-00149 • 9 Jan 2026', 'fa-solid fa-code', 'bg-purple-600', 'assets/certificate-revou-se.pdf')">
-                        <div class="cert-preview-frame">
-                            <img src="assets/Sertifikat_Revou.jpg" width="900" height="507" loading="lazy"
-                                decoding="async" alt="Sertifikat Intro to Software Engineering RevoU">
-                            <div class="cert-badge-tag badge-certified">
-                                <i class="fa-solid fa-certificate"></i> Certified
-                            </div>
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center gap-2 mb-2">
-                                    <span
-                                        class="w-6 h-6 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center text-xs">
-                                        <i class="fa-solid fa-code"></i>
-                                    </span>
-                                    <span
-                                        class="text-xs font-bold text-purple-600 uppercase tracking-wider">RevoU</span>
-                                </div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-purple-600 transition-colors">
-                                    Intro to Software Engineering</h3>
-                                <p class="text-slate-500 text-sm mb-4">Program mencakup dasar-dasar Software
-                                    Engineering, computational thinking, workflow aplikasi web, dan algoritma.</p>
-                            </div>
-                            <div class="cert-card-footer">
-                                <span class="text-slate-400 font-mono text-[11px] truncate max-w-[130px]"
-                                    title="CCSE 050126-01-1-00149">CCSE 050126-01-1</span>
-                                <a href="assets/certificate-revou-se.pdf" target="_blank" rel="noopener noreferrer"
-                                    onclick="event.stopPropagation()" class="btn-cert-action cert-btn-revou"
-                                    title="Buka Dokumen PDF Resmi di Tab Baru">
-                                    <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                                    <span>Buka PDF</span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Certificate 3: Academic Degree UPI YPTK Padang -->
-                    <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col cursor-pointer"
-                        onclick="openCertModal('assets/IJAZAH_I_GUSTI_AGUNG_KETUT_AGUNG_watermark.jpg', 'Sarjana Komputer (S.Kom) - CumLaude', 'Universitas Putra Indonesia YPTK Padang', 'Predikat Cum Laude • IPK 3,68 / 4.00 • Juara Kelas & Beasiswa', 'fa-solid fa-graduation-cap', 'bg-amber-500')">
-                        <div class="cert-preview-frame">
-                            <img src="assets/IJAZAH_I_GUSTI_AGUNG_KETUT_AGUNG_watermark.jpg" width="900" height="507"
-                                loading="lazy" decoding="async" alt="Ijazah S1 Sistem Informasi UPI YPTK Padang">
-                            <div class="cert-badge-tag badge-cumlaude">
-                                <i class="fa-solid fa-award"></i> CumLaude
-                            </div>
-                        </div>
-                        <div class="p-6 flex-grow flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center gap-2 mb-2">
-                                    <span
-                                        class="w-6 h-6 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center text-xs">
-                                        <i class="fa-solid fa-graduation-cap"></i>
-                                    </span>
-                                    <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">UPI YPTK
-                                        Padang</span>
-                                </div>
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-amber-600 transition-colors">
-                                    S1 Sistem Informasi (S.Kom)</h3>
-                                <p class="text-slate-500 text-sm mb-4">Lulusan IPK 3,68 (Cumlaude), Piagam Juara Kelas
-                                    (Semester 6, 2, 5), dan penerima Beasiswa Prestasi universitas.</p>
-                            </div>
-                            <div class="cert-card-footer">
-                                <span class="text-slate-400 font-medium truncate max-w-[130px]"
-                                    title="IPK 3,68 / 4.00 (Cumlaude)">IPK 3,68 (Cumlaude)</span>
-                                <button type="button"
-                                    onclick="openCertModal('assets/IJAZAH_I_GUSTI_AGUNG_KETUT_AGUNG_watermark.jpg', 'Sarjana Komputer (S.Kom) - Cum Laude', 'Universitas Putra Indonesia YPTK Padang', 'Predikat Cum Laude • IPK 3,68 / 4.00 • Juara Kelas & Beasiswa', 'fa-solid fa-graduation-cap', 'bg-amber-500'); event.stopPropagation();"
-                                    class="btn-cert-action cert-btn-cumlaude" title="Buka Pratinjau Ijazah Resmi">
-                                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-                                    <span>Buka Ijazah</span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-        <section id="project" class="py-24 bg-slate-50">
-            <div class="container mx-auto px-6 reveal">
-                <div class="text-center mb-16">
-                    <div class="inline-block px-4 py-1.5 bg-blue-50 rounded-full border border-blue-100 mb-4">
-                        <span class="text-blue-600 text-xs font-bold uppercase tracking-widest"
-                            data-i18n="proj_badge">Portfolio Showcase</span>
-                    </div>
-                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 leading-[1.2]"
-                        data-i18n="proj_title">Proyek & Aplikasi Unggulan</h2>
-                    <p class="text-slate-600 mt-4 max-w-2xl mx-auto" data-i18n="proj_desc">Kumpulan solusi digital yang
-                        saya kembangkan, mulai
-                        dari aplikasi interaktif hingga pengembangan landing page profesional.</p>
-                </div>
-
-                <!-- Interactive Category Filter Tabs -->
-                <div class="project-filter-container">
-                    <button type="button" class="project-filter-btn active" data-filter="all">
-                        <i class="fa-solid fa-layer-group"></i> <span data-i18n="filter_all">Semua Proyek</span>
-                    </button>
-                    <button type="button" class="project-filter-btn" data-filter="web">
-                        <i class="fa-solid fa-globe"></i> <span data-i18n="filter_web">Web App & Fullstack</span>
-                    </button>
-                    <button type="button" class="project-filter-btn" data-filter="app">
-                        <i class="fa-solid fa-laptop-code"></i> <span data-i18n="filter_app">Utilities & Tools</span>
-                    </button>
-                    <button type="button" class="project-filter-btn" data-filter="interactive">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="filter_interactive">Interactive
-                            & UI</span>
-                    </button>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Project 1: GymPulse - Smart RFID Gym & Membership App -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="web">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/GymPulse.png" width="1280" height="720" loading="lazy" decoding="async"
-                                    alt="Screenshot GymPulse Smart RFID Fitness & Membership App"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-gympulse">
-                                    <i class="fa-solid fa-dumbbell text-lime-300"></i>
-                                    <span>Smart RFID Gym</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-lime-600 transition-colors">
-                                    GymPulse — Smart RFID Fitness</h3>
-                                <p class="text-slate-500 text-sm mb-4">Aplikasi web pusat kebugaran terintegrasi RFID
-                                    tap-in, katalog fasilitas, kalkulator BMI, pendaftaran membership otomatis,
-                                    memangkas waktu antre kasir 60%.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-brands fa-react text-[#61DAFB]"></i>
-                                        React / SPA</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        Tailwind CSS</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        JavaScript</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-id-card text-emerald-500"></i>
-                                        Smart RFID</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('gympulse')" class="btn-project-detail"
-                                title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://gym-membership-app-opal.vercel.app/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/gym-membership-app" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 2: MarketFee - Marketplace Profit & Fee Calculator -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="web">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/MarketFee.webp" width="900" height="507" loading="lazy"
-                                    decoding="async"
-                                    alt="Screenshot MarketFee Kalkulator Biaya Admin & Laba Bersih Marketplace"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-marketfee">
-                                    <i class="fa-solid fa-chart-pie text-amber-300"></i>
-                                    <span>Marketplace App</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
-                                    MarketFee — Kalkulator Marketplace</h3>
-                                <p class="text-slate-500 text-sm mb-4">Aplikasi analitik biaya admin komisi merchant,
-                                    estimasi laba bersih, dan komparasi 4 platform (Shopee, Tokopedia, TikTok, Lazada)
-                                    dengan akurasi 100%.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        JavaScript ES6+</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        Tailwind CSS</span>
-                                    <span class="project-tech-tag"><i
-                                            class="fa-solid fa-chart-pie text-emerald-500"></i> Chart.js</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-bolt text-indigo-500"></i>
-                                        Multi-Channel</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('marketfee')" class="btn-project-detail"
-                                title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://igustiagung0512.github.io/kalkulator-marketplace/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/kalkulator-marketplace" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 3: InvoiceMaster - Generator Invoice & Struk Kasir POS -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="web">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/InvoiceMaster.webp" width="900" height="507" loading="lazy"
-                                    decoding="async"
-                                    alt="Screenshot InvoiceMaster Generator Faktur Nota Digital dan Struk Kasir POS PDF"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-invoice">
-                                    <i class="fa-solid fa-receipt text-amber-300"></i>
-                                    <span>POS & Billing</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-indigo-600 transition-colors">
-                                    InvoiceMaster — Generator Invoice & POS</h3>
-                                <p class="text-slate-500 text-sm mb-4">Aplikasi generator faktur resmi & nota thermal
-                                    POS 80mm dengan live preview, tanda tangan digital, kalkulasi pajak otomatis, dan
-                                    ekspor PDF instan.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        JavaScript ES6+</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        Tailwind CSS</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-file-pdf text-red-500"></i>
-                                        jsPDF & Canvas</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-receipt text-indigo-500"></i>
-                                        POS Thermal</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('invoicemaster')" class="btn-project-detail"
-                                title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://igustiagung0512.github.io/invoice-generator/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/invoice-generator" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 4: Personal Web Portfolio -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="web">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/WebPortfolio.webp" width="900" height="507" loading="lazy"
-                                    decoding="async" alt="Screenshot Personal Web Portfolio"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-portfolio">
-                                    <i class="fa-solid fa-globe text-cyan-200"></i>
-                                    <span>Current Site</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
-                                    Personal Web Portfolio</h3>
-                                <p class="text-slate-500 text-sm mb-4">Website portfolio interaktif dengan performa Edge
-                                    CDN Vercel, multi-bahasa ID/EN, lightbox dokumen sertifikat, dan form kontak AJAX.
-                                </p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-brands fa-html5 text-orange-500"></i>
-                                        HTML5</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        Tailwind</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        Vanilla JS</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <a href="https://igustiagung0512.github.io/PortfolioIgustiAgungKetutAgung/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/PortfolioIgustiAgungKetutAgung" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 5: Web Company Profile -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="web">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Company Profile.webp" width="900" height="507" loading="lazy"
-                                    decoding="async" alt="Screenshot Web Company Profile Jok Motor"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-company">
-                                    <i class="fa-solid fa-building text-blue-300"></i>
-                                    <span>Company Profile</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
-                                    Web Company Profile</h3>
-                                <p class="text-slate-500 text-sm mb-4">Website profil bisnis toko Jok Motor (Leather
-                                    Shop) dengan tata letak elegan dan integrasi WhatsApp booking yang mendongkrak
-                                    konversi 45%.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-brands fa-html5 text-orange-500"></i>
-                                        HTML5</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        CSS3</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        JavaScript</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('company-profile')"
-                                class="btn-project-detail" title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://igustiagung0512.github.io/Profile-Company-Jok-Motor/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/Profile-Company-Jok-Motor" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 6: Web To-Do List -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="app">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Todolist.webp" width="900" height="507" loading="lazy" decoding="async"
-                                    alt="Screenshot Web To-Do List"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-todolist">
-                                    <i class="fa-solid fa-list-check text-purple-200"></i>
-                                    <span>Task Manager</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-purple-600 transition-colors">
-                                    Web To-Do List</h3>
-                                <p class="text-slate-500 text-sm mb-4">Aplikasi manajemen tugas harian yang memanfaatkan
-                                    LocalStorage untuk penyimpanan persisten offline dengan waktu muat di bawah 200ms.
-                                </p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        Vanilla JS</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-database text-purple-500"></i>
-                                        LocalStorage</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        Modern UI</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('todolist')" class="btn-project-detail"
-                                title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://igustiagung0512.github.io/To-do-list/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/To-do-list" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 7: Digital Calculator -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="app">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Kalkulator.webp" width="900" height="507" loading="lazy"
-                                    decoding="async" alt="Screenshot Web Kalkulator"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-calculator">
-                                    <i class="fa-solid fa-calculator text-yellow-200"></i>
-                                    <span>Math Utility</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-orange-600 transition-colors">
-                                    Digital Calculator</h3>
-                                <p class="text-slate-500 text-sm mb-4">Alat bantu hitung matematis dengan antarmuka
-                                    bersih, respons instan nol jeda, dan parsing operand presisi JavaScript murni.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-solid fa-calculator text-blue-500"></i>
-                                        Math Logic</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i>
-                                        Vanilla JS</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-orange-500"></i>
-                                        CSS Grid</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('calculator')" class="btn-project-detail"
-                                title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://igustiagung0512.github.io/Kalkulator/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/Kalkulator" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 8: Responsive Navbar -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="interactive">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Navbar.webp" width="900" height="507" loading="lazy" decoding="async"
-                                    alt="Screenshot Responsive Navbar"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-navbar">
-                                    <i class="fa-solid fa-bars-staggered text-emerald-200"></i>
-                                    <span>UI Navigation</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-green-600 transition-colors">
-                                    Responsive Navbar</h3>
-                                <p class="text-slate-500 text-sm mb-4">Implementasi menu navigasi multi-perangkat yang
-                                    adaptif dengan transisi animasi hamburger menu yang ultra mulus.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i
-                                            class="fa-solid fa-mobile-screen-button text-green-500"></i> Responsive
-                                        UI</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        CSS Animation</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i> DOM
-                                        Event</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <a href="https://igustiagung0512.github.io/Navbar-Responsif/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/Navbar-Responsif" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 9: Dark Mode Switcher -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="interactive">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Darklight.webp" width="900" height="507" loading="lazy"
-                                    decoding="async" alt="Screenshot Dark Mode Switcher"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-darkmode">
-                                    <i class="fa-solid fa-circle-half-stroke text-amber-300"></i>
-                                    <span>Theme Engine</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-yellow-500 transition-colors">
-                                    Dark Mode Switcher</h3>
-                                <p class="text-slate-500 text-sm mb-4">Fitur pengubah tema tampilan terang & gelap
-                                    dengan penyimpanan preferensi mode otomatis tanpa screen-flickering.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-solid fa-moon text-yellow-500"></i>
-                                        Theme Engine</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-database text-purple-500"></i>
-                                        Storage</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        CSS Variables</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <button type="button" onclick="openProjectModal('darkmode')" class="btn-project-detail"
-                                title="Lihat Detail Studi Kasus">
-                                <i class="fa-solid fa-file-lines"></i>
-                                <span data-i18n="btn_case_study">Studi Kasus</span>
-                            </button>
-                            <a href="https://igustiagung0512.github.io/Dark-Light-Mode/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/Dark-Light-Mode" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 10: Retro Snake Game -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="interactive">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Screenshot (1349).webp" width="900" height="507" loading="lazy"
-                                    decoding="async" alt="Screenshot Retro Snake Game"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-snake">
-                                    <i class="fa-solid fa-gamepad text-yellow-300"></i>
-                                    <span>Arcade Game</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-red-600 transition-colors">
-                                    Retro Snake Game</h3>
-                                <p class="text-slate-500 text-sm mb-4">Game klasik interaktif dengan sistem deteksi
-                                    tabrakan, leaderboard skor tertinggi, dan rendering HTML5 Canvas API.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i class="fa-solid fa-gamepad text-red-500"></i>
-                                        Canvas API</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i> Game
-                                        Loop</span>
-                                    <span class="project-tech-tag"><i class="fa-solid fa-trophy text-amber-500"></i>
-                                        Highscore</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <a href="https://igustiagung0512.github.io/Retro-Snake-Game/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span data-i18n="btn_demo">Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/Retro-Snake-Game" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span data-i18n="btn_code">Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- Project 11: Responsive Contact Form -->
-                    <div class="project-card-item group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-100 flex flex-col justify-between"
-                        data-category="interactive">
-                        <div>
-                            <div class="relative overflow-hidden h-52">
-                                <img src="assets/Contact.webp" width="900" height="507" loading="lazy" decoding="async"
-                                    alt="Screenshot Responsive Contact Form"
-                                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
-                                <div class="project-card-badge badge-contact">
-                                    <i class="fa-solid fa-envelope-circle-check text-cyan-200"></i>
-                                    <span>Contact Form</span>
-                                </div>
-                            </div>
-                            <div class="p-6 pb-2">
-                                <h3
-                                    class="text-xl font-bold text-slate-900 mb-2 group-hover:text-cyan-600 transition-colors">
-                                    Responsive Contact Form</h3>
-                                <p class="text-slate-500 text-sm mb-4">Halaman formulir kontak yang responsif dengan
-                                    sistem
-                                    validasi input data dan umpan balik pengguna interaktif.</p>
-                                <div class="flex flex-wrap gap-1.5 mb-2">
-                                    <span class="project-tech-tag"><i
-                                            class="fa-solid fa-envelope-circle-check text-cyan-500"></i> Form
-                                        Validation</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-css3-alt text-blue-500"></i>
-                                        CSS3 UI</span>
-                                    <span class="project-tech-tag"><i class="fa-brands fa-js text-yellow-500"></i> DOM
-                                        Event</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-card-actions">
-                            <a href="https://igustiagung0512.github.io/Contact-Form/" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-demo" title="Buka Demo Langsung">
-                                <span>Lihat Demo</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://github.com/IgustiAgung0512/Contact-Form" target="_blank"
-                                rel="noopener noreferrer" class="btn-project-code" title="Lihat Source Code di GitHub">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                <span>Source Code</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- GitHub Profile CTA Card (Always Visible) -->
-                    <div class="project-card-item group bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 border border-slate-700 flex flex-col justify-center p-8 relative"
-                        data-category="all">
-                        <i class="fa-brands fa-github absolute -bottom-10 -right-10 text-9xl text-white/5 group-hover:text-white/10 transition-all duration-500"
-                            aria-hidden="true"></i>
-
-                        <div class="relative z-10">
-                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center mb-6">
-                                <i class="fa-brands fa-github text-2xl text-white" aria-hidden="true"></i>
-                            </div>
-
-                            <h3 class="text-2xl font-bold text-white mb-4">Tertarik melihat balik layar?</h3>
-
-                            <p class="text-slate-400 text-sm mb-8 leading-relaxed">
-                                Semua proyek di atas bersifat open-source. Silakan mampir ke GitHub saya untuk melihat
-                                detail kodingan, struktur folder, dan dokumentasi lengkapnya.
-                            </p>
-
-                            <a href="https://github.com/IgustiAgung0512" target="_blank" rel="noopener noreferrer"
-                                class="inline-flex items-center gap-2 bg-white text-slate-900 px-6 py-3 rounded-xl font-bold text-sm hover:bg-blue-500 hover:text-white transition-all transform active:scale-95">
-                                Kunjungi GitHub Saya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="contact" class="py-24 bg-white relative overflow-hidden">
-            <div
-                class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-[500px] h-[500px] bg-blue-50 rounded-full blur-[120px] opacity-60">
-            </div>
-            <div
-                class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/4 w-[500px] h-[500px] bg-indigo-50 rounded-full blur-[120px] opacity-60">
-            </div>
-
-            <div class="container mx-auto px-6 reveal">
-                <div class="max-w-6xl mx-auto">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-
-                        <!-- Left Column: Contact Info & Quick Reach (5 cols) -->
-                        <div class="lg:col-span-5 space-y-6">
-                            <div>
-                                <div class="inline-block px-4 py-1.5 bg-blue-100 rounded-full mb-4">
-                                    <span class="text-blue-600 text-xs font-bold uppercase tracking-widest"
-                                        data-i18n="contact_badge">Get In Touch</span>
-                                </div>
-                                <h2 class="text-3xl md:text-4xl lg:text-5xl font-black text-slate-900 leading-tight">
-                                    <span data-i18n="contact_title_1">Siap Memulai</span> <span class="text-blue-600"
-                                        data-i18n="contact_title_2">Proyek Baru?</span>
-                                </h2>
-                                <p class="text-slate-500 text-base md:text-lg mt-4 leading-relaxed"
-                                    data-i18n="contact_desc">
-                                    Jangan biarkan ide hebat Anda hanya menjadi rencana. Mari berdiskusi dan ubah ide
-                                    tersebut menjadi solusi digital yang nyata.
-                                </p>
-                            </div>
-
-                            <div class="flex flex-col gap-3">
-                                <div class="flex items-center gap-3 text-slate-700 font-medium text-sm">
-                                    <div
-                                        class="w-10 h-10 bg-blue-50 shadow-sm border border-blue-100 rounded-xl flex items-center justify-center text-blue-600 flex-shrink-0">
-                                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-                                    </div>
-                                    <span data-i18n="contact_loc">Jimbaran, Bali, Indonesia</span>
-                                </div>
-                                <div class="flex items-center gap-3 text-slate-700 font-medium text-sm">
-                                    <div
-                                        class="w-10 h-10 bg-green-50 shadow-sm border border-green-100 rounded-xl flex items-center justify-center text-green-600 flex-shrink-0">
-                                        <i class="fa-solid fa-clock" aria-hidden="true"></i>
-                                    </div>
-                                    <span data-i18n="contact_avail">Tersedia untuk Pekerjaan / Freelance</span>
-                                </div>
-                            </div>
-
-                            <!-- WhatsApp & Direct Email Quick Cards -->
-                            <div class="space-y-3 pt-2">
-                                <a href="https://wa.me/6289524254219?text=Halo%20I%20Gusti%20Agung,%20saya%20tertarik%20untuk%20berdiskusi%20mengenai%20proyek%20web."
-                                    target="_blank" rel="noopener noreferrer" class="contact-card contact-card-wa">
-                                    <div class="flex items-center min-w-0 flex-1">
-                                        <div class="contact-card-icon-wrap wa">
-                                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-                                        </div>
-                                        <div class="contact-card-content">
-                                            <span class="contact-card-badge">WhatsApp Quick Chat</span>
-                                            <span class="contact-card-value">+62 895 2425 4219</span>
-                                        </div>
-                                    </div>
-                                    <div class="contact-card-action">
-                                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                                    </div>
-                                </a>
-
-                                <div class="contact-card contact-card-email">
-                                    <a href="mailto:igustiagung00@gmail.com" class="contact-card-main-link"
-                                        title="Kirim Email ke igustiagung00@gmail.com">
-                                        <div class="contact-card-icon-wrap email">
-                                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
-                                        </div>
-                                        <div class="contact-card-content">
-                                            <span class="contact-card-badge">Email Inquiry</span>
-                                            <span class="contact-card-value">igustiagung00@gmail.com</span>
-                                        </div>
-                                    </a>
-                                    <div class="contact-card-action-group">
-                                        <button type="button"
-                                            onclick="copyToClipboard('igustiagung00@gmail.com', 'Alamat email berhasil disalin!')"
-                                            title="Salin Email" aria-label="Salin alamat email"
-                                            class="contact-action-btn-copy">
-                                            <i class="fa-solid fa-copy" aria-hidden="true"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Right Column: Interactive Direct Contact Form (7 cols) -->
-                        <div class="lg:col-span-7">
-                            <div class="contact-form-container relative overflow-hidden">
-                                <div class="flex items-center gap-2 mb-6">
-                                    <div class="w-2.5 h-2.5 rounded-full bg-blue-600"></div>
-                                    <h3 class="text-xl md:text-2xl font-bold text-slate-900" data-i18n="form_title">
-                                        Kirim Pesan Langsung</h3>
-                                </div>
-
-                                <form id="contact-form" class="space-y-4">
-                                    <!-- Anti-Bot Honeypot Security Field -->
-                                    <div style="display:none !important;" aria-hidden="true">
-                                        <input type="text" id="contact-honeypot" name="website_url" tabindex="-1"
-                                            autocomplete="off">
-                                    </div>
-
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div>
-                                            <label for="contact-name" class="form-group-label"
-                                                data-i18n="form_name">Nama Lengkap</label>
-                                            <input type="text" id="contact-name" required
-                                                placeholder="Masukkan nama Anda" class="form-input-field">
-                                        </div>
-                                        <div>
-                                            <label for="contact-email" class="form-group-label"
-                                                data-i18n="form_email">Alamat Email</label>
-                                            <input type="email" id="contact-email" required placeholder="nama@email.com"
-                                                class="form-input-field">
-                                        </div>
-                                    </div>
-
-                                    <div>
-                                        <label for="contact-subject" class="form-group-label"
-                                            data-i18n="form_subject">Keperluan / Subjek</label>
-                                        <select id="contact-subject" class="form-input-field">
-                                            <option value="Peluang Kerja / Rekrutmen" data-i18n="form_subject_opt1">
-                                                Peluang Kerja / Rekrutmen</option>
-                                            <option value="Proyek Web Development" data-i18n="form_subject_opt2">Proyek
-                                                Web Development</option>
-                                            <option value="Kerja Sama & Kemitraan" data-i18n="form_subject_opt3">Kerja
-                                                Sama & Kemitraan</option>
-                                            <option value="Konsultasi / Lainnya" data-i18n="form_subject_opt4">
-                                                Konsultasi / Lainnya</option>
-                                        </select>
-                                    </div>
-
-                                    <div>
-                                        <label for="contact-message" class="form-group-label"
-                                            data-i18n="form_message">Pesan Anda</label>
-                                        <textarea id="contact-message" rows="4" required
-                                            placeholder="Tuliskan pesan atau detail kebutuhan proyek Anda di sini..."
-                                            class="form-input-field resize-none"></textarea>
-                                    </div>
-
-                                    <button type="submit" id="contact-submit-btn" class="form-submit-btn">
-                                        <i class="fa-solid fa-paper-plane"></i>
-                                        <span data-i18n="form_send">Kirim Pesan Sekarang</span>
-                                    </button>
-
-                                    <p class="text-slate-400 text-[11px] text-center font-medium pt-1">
-                                        <i class="fa-solid fa-shield-halved text-blue-500"></i> Respons cepat & terkirim
-                                        langsung ke inbox email pribadi.
-                                    </p>
-                                </form>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="bg-blue-50/50 pt-20 pb-10 border-t border-blue-100">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-10 mb-16">
-
-                <div class="max-w-full md:max-w-md">
-                    <div class="flex items-center justify-center md:justify-start gap-3 mb-4">
-                        <div
-                            class="flex-shrink-0 px-3 py-1 bg-blue-600 rounded-lg flex items-center justify-center shadow-md shadow-blue-200">
-                            <span class="text-white font-black text-sm tracking-tighter whitespace-nowrap">IGAKA</span>
-                        </div>
-
-                        <h3
-                            class="text-xl md:text-2xl font-black text-slate-900 tracking-tighter uppercase whitespace-nowrap">
-                            I Gusti Agung<span class="text-blue-600"> Ketut Agung</span><span
-                                class="text-xs text-slate-400 font-medium ml-1">, S.Kom</span>
-                        </h3>
-                    </div>
-                    <p class="text-slate-500 text-sm leading-relaxed font-medium">
-                        Membantu organisasi dan bisnis berkembang melalui integrasi website modern, analisis sistem,
-                        serta administrasi operasional yang rapi dan efisien.
-                    </p>
-                </div>
-
-                <div class="footer-social-links">
-                    <a href="https://github.com/IgustiAgung0512" target="_blank" rel="noopener noreferrer"
-                        aria-label="Kunjungi GitHub"
-                        class="w-14 h-14 flex items-center justify-center bg-white text-slate-600 rounded-2xl shadow-sm hover:bg-slate-900 hover:text-white transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl">
-                        <i class="fa-brands fa-github text-2xl" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://linkedin.com/in/i-gusti-agung-ketut-agung-160415269" target="_blank"
-                        rel="noopener noreferrer" aria-label="Kunjungi LinkedIn"
-                        class="w-14 h-14 flex items-center justify-center bg-white text-blue-600 rounded-2xl shadow-sm hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl">
-                        <i class="fa-brands fa-linkedin-in text-2xl" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://www.instagram.com/gusti_agung29" target="_blank" rel="noopener noreferrer"
-                        aria-label="Kunjungi Instagram"
-                        class="w-14 h-14 flex items-center justify-center bg-white text-pink-500 rounded-2xl shadow-sm hover:bg-pink-500 hover:text-white transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl">
-                        <i class="fa-brands fa-instagram text-2xl" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-blue-200 to-transparent mb-8"></div>
-
-            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-                <div class="flex items-center gap-2 text-slate-500 text-xs font-bold uppercase tracking-widest">
-                    <p>© 2026 Developed</p>
-                    <p>by I Gusti Agung Ketut Agung, S.Kom</p>
-                </div>
-
-                <div class="flex flex-wrap justify-center gap-6">
-                    <div class="flex items-center gap-2 group">
-                        <i class="fa-brands fa-html5 text-orange-500 text-sm" aria-hidden="true"></i>
-                        <span
-                            class="text-[10px] font-black text-slate-500 group-hover:text-slate-900 transition-colors uppercase tracking-widest">HTML5</span>
-                    </div>
-                    <div class="flex items-center gap-2 group">
-                        <i class="fa-brands fa-css3-alt text-blue-500 text-sm" aria-hidden="true"></i>
-                        <span
-                            class="text-[10px] font-black text-slate-500 group-hover:text-slate-900 transition-colors uppercase tracking-widest">Tailwind</span>
-                    </div>
-                    <div class="flex items-center gap-2 group">
-                        <i class="fa-brands fa-js text-yellow-500 text-sm" aria-hidden="true"></i>
-                        <span
-                            class="text-[10px] font-black text-slate-500 group-hover:text-slate-900 transition-colors uppercase tracking-widest">JavaScript</span>
-                    </div>
-                    <div class="flex items-center gap-2 group">
-                        <i class="fa-brands fa-laravel text-red-500 text-sm" aria-hidden="true"></i>
-                        <span
-                            class="text-[10px] font-black text-slate-500 group-hover:text-slate-900 transition-colors uppercase tracking-widest">Laravel</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- PROJECT CASE STUDY MODAL -->
-    <div id="project-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
-        <button type="button" onclick="closeProjectModal()" class="modal-floating-close" title="Tutup (ESC)"
-            aria-label="Tutup modal">
-            <i class="fa-solid fa-xmark"></i>
-        </button>
-        <div id="project-modal-content">
-            <div class="project-modal-header">
-                <div class="flex items-center gap-3 overflow-hidden">
-                    <div
-                        class="w-10 h-10 rounded-xl flex items-center justify-center text-white bg-blue-600 shadow-sm flex-shrink-0">
-                        <i class="fa-solid fa-layer-group text-lg"></i>
-                    </div>
-                    <div class="overflow-hidden">
-                        <h3 id="project-modal-title"
-                            class="text-base md:text-lg font-bold text-slate-900 leading-snug truncate">Judul Proyek
-                        </h3>
-                        <p id="project-modal-category" class="text-xs text-blue-600 font-semibold truncate">Kategori
-                            Proyek</p>
-                    </div>
-                </div>
-                <button type="button" onclick="closeProjectModal()" class="modal-close-btn" aria-label="Tutup modal">
-                    <i class="fa-solid fa-xmark"></i>
-                    <span>Tutup</span>
-                </button>
-            </div>
-            <div class="project-modal-body">
-                <div
-                    class="w-full h-48 md:h-60 rounded-2xl overflow-hidden mb-6 border border-slate-200 shadow-inner bg-slate-100 flex items-center justify-center">
-                    <img id="project-modal-img" src="" alt="Screenshot Proyek" class="w-full h-full object-cover">
-                </div>
-
-                <div class="space-y-4 text-sm text-slate-600">
-                    <div>
-                        <h4 class="case-study-section-title"><i class="fa-solid fa-circle-question"></i> Latar Belakang
-                            & Masalah</h4>
-                        <p id="project-modal-problem" class="leading-relaxed"></p>
-                    </div>
-                    <div>
-                        <h4 class="case-study-section-title"><i class="fa-solid fa-lightbulb"></i> Solusi & Arsitektur
-                        </h4>
-                        <p id="project-modal-solution" class="leading-relaxed"></p>
-                    </div>
-                    <div class="case-study-impact-box">
-                        <h4 class="case-study-section-title text-amber-700 mb-1"><i
-                                class="fa-solid fa-chart-line text-amber-600"></i> Dampak & Hasil Terukur</h4>
-                        <p id="project-modal-impact" class="text-slate-800 font-medium leading-relaxed"></p>
-                    </div>
-                    <div>
-                        <h4 class="case-study-section-title"><i class="fa-solid fa-microchip"></i> Teknologi yang
-                            Digunakan</h4>
-                        <div id="project-modal-tech" class="flex flex-wrap gap-1.5 mt-2"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="project-modal-footer">
-                <button type="button" onclick="closeProjectModal()"
-                    class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-bold transition-colors flex items-center gap-1.5 text-xs">
-                    <i class="fa-solid fa-arrow-left"></i> Kembali
-                </button>
-                <div class="flex items-center gap-2">
-                    <a id="project-modal-demo" href="#" target="_blank" rel="noopener noreferrer"
-                        class="btn-project-demo text-xs">
-                        <span>Lihat Demo</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
-                    <a id="project-modal-code" href="#" target="_blank" rel="noopener noreferrer"
-                        class="btn-project-code text-xs">
-                        <i class="fa-brands fa-github"></i> <span>GitHub</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- CERTIFICATE MODAL LIGHTBOX -->
-    <div id="cert-modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="modal-cert-title">
-        <!-- Floating Close Button (Always visible on top right) -->
-        <button type="button" onclick="closeCertModal()" class="modal-floating-close"
-            title="Kembali ke Portofolio (ESC)" aria-label="Tutup modal">
-            <i class="fa-solid fa-xmark"></i>
-        </button>
-
-        <div id="cert-modal-content">
-            <!-- Modal Header -->
-            <div class="cert-modal-header">
-                <div class="flex items-center gap-3 overflow-hidden">
-                    <div id="modal-cert-badge-icon"
-                        class="w-10 h-10 rounded-xl flex items-center justify-center text-white bg-blue-600 shadow-sm flex-shrink-0">
-                        <i class="fa-solid fa-award text-lg"></i>
-                    </div>
-                    <div class="overflow-hidden">
-                        <h3 id="modal-cert-title"
-                            class="text-base md:text-lg font-bold text-slate-900 leading-snug truncate">Judul Sertifikat
-                        </h3>
-                        <p id="modal-cert-issuer" class="text-xs text-slate-500 font-medium truncate">Penerbit
-                            Sertifikat</p>
-                    </div>
-                </div>
-                <div class="flex items-center gap-2 flex-shrink-0 ml-3">
-                    <a id="modal-cert-open-tab" href="#" target="_blank" rel="noopener noreferrer"
-                        class="px-3 py-2 rounded-xl text-slate-600 hover:text-blue-600 hover:bg-white border border-slate-200 transition-all text-xs font-semibold flex items-center gap-1.5"
-                        title="Buka di tab baru">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        <span class="hidden sm:inline">Buka Dokumen</span>
-                    </a>
-                    <button type="button" onclick="closeCertModal()" class="modal-close-btn" aria-label="Tutup modal"
-                        title="Kembali">
-                        <i class="fa-solid fa-xmark"></i>
-                        <span>Tutup</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Modal Body (Image preview) -->
-            <div class="cert-modal-body">
-                <img id="modal-cert-img" src="" alt="Pratinjau Sertifikat" loading="eager">
-            </div>
-
-            <!-- Modal Footer -->
-            <div class="cert-modal-footer">
-                <span id="modal-cert-id"
-                    class="font-mono bg-slate-100 px-3 py-1.5 rounded-lg text-slate-700 text-[11px] md:text-xs">ID
-                    Kredensial Terverifikasi</span>
-                <div class="flex items-center gap-2">
-                    <a id="modal-cert-download" href="#" download
-                        class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold transition-all flex items-center gap-2 shadow-sm shadow-blue-200 text-xs">
-                        <i class="fa-solid fa-download"></i> Unduh
-                    </a>
-                    <button type="button" onclick="closeCertModal()"
-                        class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-bold transition-colors flex items-center gap-1.5 text-xs">
-                        <i class="fa-solid fa-arrow-left"></i> Kembali
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Back to Top Button -->
-    <a href="#home" id="back-to-top" aria-label="Kembali ke atas"
-        class="w-12 h-12 bg-blue-600 hover:bg-yellow-500 text-white rounded-2xl shadow-xl flex items-center justify-center transition-all duration-300 transform hover:scale-110 active:scale-95 group">
-        <i class="fa-solid fa-arrow-up transition-transform duration-300 group-hover:-translate-y-1"
-            aria-hidden="true"></i>
+<body>
+<a class="skip" href="#work">Langsung ke karya</a>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Beranda">
+      <span class="brand-mark" aria-hidden="true">IA</span>
+      <span class="brand-text">
+        <strong>I Gusti Agung Ketut Agung</strong>
+        <em data-i18n="brand_role">HR &amp; Admin Finance · Front End Developer</em>
+      </span>
     </a>
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#work" data-i18n="nav_work">Karya</a>
+      <a href="#services" data-i18n="nav_services">Layanan</a>
+      <a href="#about" data-i18n="nav_about">Tentang</a>
+      <a href="#experience" data-i18n="nav_experience">Pengalaman</a>
+      <a href="#contact" data-i18n="nav_contact">Kontak</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Ganti bahasa"><span class="lang-id">ID</span><span class="lang-sep">/</span><span class="lang-en">EN</span></button>
+      <a class="btn btn-sm btn-ink" href="assets/CV-I-Gusti-Agung-Ketut-Agung.pdf" download data-i18n="btn_cv">Unduh CV</a>
+      <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
 
-    <!-- Toast Notification -->
-    <div id="toast" role="status" aria-live="polite"
-        class="bg-slate-900 text-white text-xs md:text-sm font-semibold px-5 py-3 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3">
-        <i class="fa-solid fa-circle-check text-green-400 text-base" aria-hidden="true"></i>
-        <span id="toast-message">Berhasil disalin ke clipboard!</span>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Navigasi seluler">
+    <a href="#work" data-i18n="nav_work">Karya</a>
+    <a href="#services" data-i18n="nav_services">Layanan</a>
+    <a href="#about" data-i18n="nav_about">Tentang</a>
+    <a href="#experience" data-i18n="nav_experience">Pengalaman</a>
+    <a href="#certificates" data-i18n="nav_certs">Sertifikasi</a>
+    <a href="#contact" data-i18n="nav_contact">Kontak</a>
+  </nav>
+  <div class="menu-foot">
+    <a href="https://wa.me/6289524254219" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="mailto:igustiagung00@gmail.com">igustiagung00@gmail.com</a>
+    <a href="https://linkedin.com/in/i-gusti-agung-ketut-agung-160415269" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Portofolio 2026 · Jimbaran, Bali</p>
+        <a class="hero-jump" href="#work"><span data-i18n="hero_jump">Mulai dari karya</span> <span class="arr" aria-hidden="true">↓</span></a>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="l1">I Gusti Agung</span>
+        <span class="l2">Ketut Agung<span class="dot">.</span></span>
+      </h1>
+
+      <div class="hero-lede">
+        <div class="hero-col">
+          <p class="hero-role" data-i18n="hero_role">HR &amp; Admin Finance — Front End Developer</p>
+          <p class="hero-note"><span class="pulse" aria-hidden="true"></span> <span data-i18n="hero_note">Terbuka untuk posisi penuh waktu dan proyek freelance.</span></p>
+        </div>
+        <div class="hero-col">
+          <p class="hero-desc" data-i18n="hero_desc">Saya menjaga dua sisi tetap rapi: administrasi SDM dan keuangan yang akurat, dan antarmuka web yang enak dipakai. Sarjana Sistem Informasi, IPK 3,68 (Cumlaude).</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work"><span data-i18n="hero_cta1">Lihat karya</span> <span aria-hidden="true">↘</span></a>
+            <a class="btn" href="assets/CV-I-Gusti-Agung-Ketut-Agung.pdf" download data-i18n="hero_cta2">Unduh CV (PDF)</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="fan" aria-hidden="true">
+        <figure class="fan-card f1"><img src="assets/cases/gympulse.webp" alt="" width="1600" height="900" decoding="async"></figure>
+        <figure class="fan-card f2"><img src="assets/cases/invoicemaster.webp" alt="" width="1600" height="900" decoding="async"></figure>
+        <figure class="fan-card f3"><img src="assets/cases/marketfee.webp" alt="" width="1600" height="900" decoding="async"></figure>
+      </div>
     </div>
 
-    <div class="dg-mobile-bar" role="navigation" aria-label="Quick actions">
-        <a href="#contact" class="dg-bar-primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> <span data-i18n="nav_contact">Contact</span></a>
-        <a href="assets/CV-I-Gusti-Agung-Ketut-Agung.pdf" download class="dg-bar-secondary"><i class="fa-solid fa-download" aria-hidden="true"></i> <span data-i18n="bar_cv">Download CV</span></a>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HR Administration</span><span>·</span><span>Payroll</span><span>·</span><span>PKWT</span><span>·</span><span>Financial Reporting</span><span>·</span><span>Excel</span><span>·</span><span>HTML</span><span>·</span><span>CSS</span><span>·</span><span>JavaScript</span><span>·</span><span>Tailwind</span><span>·</span><span>React</span><span>·</span><span>Laravel</span><span>·</span><span>WordPress</span><span>·</span><span>MySQL</span><span>·</span>
+        <span>HR Administration</span><span>·</span><span>Payroll</span><span>·</span><span>PKWT</span><span>·</span><span>Financial Reporting</span><span>·</span><span>Excel</span><span>·</span><span>HTML</span><span>·</span><span>CSS</span><span>·</span><span>JavaScript</span><span>·</span><span>Tailwind</span><span>·</span><span>React</span><span>·</span><span>Laravel</span><span>·</span><span>WordPress</span><span>·</span><span>MySQL</span><span>·</span>
+      </div>
     </div>
+  </section>
 
-    <script src="script.js" defer></script>
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span data-i18n="sec_work_num">01</span> — <span data-i18n="sec_work_label">Karya terpilih</span></p>
+        <h2 class="sec-title" data-i18n="work_title">Karya terpilih</h2>
+        <p class="sec-lede" data-i18n="work_lede">Tiga proyek yang paling saya banggakan, lalu sisanya. Semuanya bisa dibuka langsung, dan kodenya terbuka di GitHub.</p>
+      </div>
+
+      <article class="case reveal">
+        <figure class="case-fig">
+          <img src="assets/cases/gympulse.webp" alt="GymPulse, aplikasi pusat kebugaran dengan tap-in RFID, tampil di jendela peramban dan ponsel" width="1600" height="900" loading="lazy" decoding="async">
+        </figure>
+        <div class="case-body">
+          <span class="case-num">01</span>
+          <h3 class="case-name">GymPulse</h3>
+          <p class="case-meta" data-i18n="case1_meta">Aplikasi web · React SPA · Bahasa Indonesia</p>
+          <p class="case-desc" data-i18n="case1_desc">Pusat kebugaran dengan pendaftaran membership, tap-in RFID, katalog fasilitas, dan kalkulator BMI. Alur daftar dipangkas supaya anggota tidak menunggu di kasir.</p>
+          <ul class="tags">
+            <li>React</li><li>Tailwind CSS</li><li>JavaScript</li><li>RFID</li>
+          </ul>
+          <div class="case-links">
+            <a class="link-arrow" href="https://gym-membership-app-opal.vercel.app/" target="_blank" rel="noopener"><span data-i18n="btn_live">Buka situs</span> <span aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/IgustiAgung0512/gym-membership-app" target="_blank" rel="noopener" data-i18n="btn_code">Kode</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case case-flip reveal">
+        <figure class="case-fig">
+          <img src="assets/cases/invoicemaster.webp" alt="InvoiceMaster, generator faktur dan nota thermal, tampil di jendela peramban dan ponsel" width="1600" height="900" loading="lazy" decoding="async">
+        </figure>
+        <div class="case-body">
+          <span class="case-num">02</span>
+          <h3 class="case-name">InvoiceMaster</h3>
+          <p class="case-meta" data-i18n="case2_meta">Alat keuangan · Vanilla JavaScript · Bahasa Indonesia</p>
+          <p class="case-desc" data-i18n="case2_desc">Membuat faktur resmi, nota thermal 80 mm, dan kwitansi dalam satu halaman, dengan pratinjau langsung, pajak otomatis, dan ekspor PDF.</p>
+          <ul class="tags">
+            <li>JavaScript</li><li>jsPDF</li><li>Canvas</li><li>POS</li>
+          </ul>
+          <div class="case-links">
+            <a class="link-arrow" href="https://igustiagung0512.github.io/invoice-generator/" target="_blank" rel="noopener"><span data-i18n="btn_live">Buka situs</span> <span aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/IgustiAgung0512/invoice-generator" target="_blank" rel="noopener" data-i18n="btn_code">Kode</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case reveal">
+        <figure class="case-fig">
+          <img src="assets/cases/marketfee.webp" alt="MarketFee, kalkulator biaya admin marketplace, tampil di jendela peramban dan ponsel" width="1600" height="900" loading="lazy" decoding="async">
+        </figure>
+        <div class="case-body">
+          <span class="case-num">03</span>
+          <h3 class="case-name">MarketFee</h3>
+          <p class="case-meta" data-i18n="case3_meta">Alat analitik · JavaScript · Bahasa Indonesia</p>
+          <p class="case-desc" data-i18n="case3_desc">Menghitung biaya admin, komisi, dan laba bersih untuk Shopee, Tokopedia, TikTok Shop, dan Lazada, supaya harga jual tidak salah hitung.</p>
+          <ul class="tags">
+            <li>Chart.js</li><li>Tailwind CSS</li><li>Multi-channel</li>
+          </ul>
+          <div class="case-links">
+            <a class="link-arrow" href="https://igustiagung0512.github.io/kalkulator-marketplace/" target="_blank" rel="noopener"><span data-i18n="btn_live">Buka situs</span> <span aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/IgustiAgung0512/kalkulator-marketplace" target="_blank" rel="noopener" data-i18n="btn_code">Kode</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="more reveal">
+        <div class="more-head">
+          <h3 data-i18n="more_title">Karya lain</h3>
+          <a class="link-plain" href="https://github.com/IgustiAgung0512" target="_blank" rel="noopener"><span data-i18n="more_all">Semua repo di GitHub</span> <span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="more-grid">
+          <li>
+            <a href="https://igustiagung0512.github.io/Profile-Company-Jok-Motor/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/jokmotor-ui.webp" alt="Company profile Agung Leather Shop" width="1600" height="900" loading="lazy" decoding="async"></span>
+              <span class="more-name">Company Profile — Agung Leather Shop</span>
+              <span class="more-tags">HTML · CSS · JavaScript</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://igustiagung0512.github.io/To-do-list/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/todolist.webp" alt="Aplikasi daftar tugas OceanFlow" width="900" height="563" loading="lazy" decoding="async"></span>
+              <span class="more-name">OceanFlow — Web To-Do List</span>
+              <span class="more-tags">Vanilla JS · LocalStorage</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://igustiagung0512.github.io/Retro-Snake-Game/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/snake.webp" alt="Game Retro Snake" width="900" height="563" loading="lazy" decoding="async"></span>
+              <span class="more-name">Retro Snake Game</span>
+              <span class="more-tags">Canvas API · Game loop</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://igustiagung0512.github.io/Kalkulator/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/kalkulator.webp" alt="Aplikasi kalkulator digital" width="900" height="563" loading="lazy" decoding="async"></span>
+              <span class="more-name">Digital Calculator</span>
+              <span class="more-tags">Vanilla JS · CSS Grid</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://igustiagung0512.github.io/Navbar-Responsif/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/navbar.webp" alt="Menu navigasi responsif" width="900" height="563" loading="lazy" decoding="async"></span>
+              <span class="more-name">Responsive Navbar</span>
+              <span class="more-tags">CSS Animation · DOM</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://igustiagung0512.github.io/Dark-Light-Mode/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/darkmode.webp" alt="Pengubah tema terang dan gelap" width="900" height="563" loading="lazy" decoding="async"></span>
+              <span class="more-name">Dark Mode Switcher</span>
+              <span class="more-tags">CSS Variables · Storage</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://igustiagung0512.github.io/Contact-Form/" target="_blank" rel="noopener">
+              <span class="thumb"><img src="assets/cases/contactform.webp" alt="Formulir kontak responsif" width="900" height="563" loading="lazy" decoding="async"></span>
+              <span class="more-name">Responsive Contact Form</span>
+              <span class="more-tags">Form validation · CSS3</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span data-i18n="sec_svc_num">02</span> — <span data-i18n="sec_svc_label">Yang saya kerjakan</span></p>
+        <h2 class="sec-title" data-i18n="svc_title">Yang bisa saya bantu</h2>
+      </div>
+      <ul class="svc">
+        <li class="reveal">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 9h8M8 13h5M8 17h3"/></svg></span>
+          <h3 data-i18n="svc1_title">Administrasi SDM</h3>
+          <p data-i18n="svc1_desc">Rekrutmen, data karyawan, absensi, PKWT, dan dokumen kerja yang rapi serta siap diperiksa.</p>
+        </li>
+        <li class="reveal">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 19V5m0 14h16"/><path d="M8 15l3-4 3 3 4-6"/></svg></span>
+          <h3 data-i18n="svc2_title">Admin Keuangan</h3>
+          <p data-i18n="svc2_desc">Rekap omzet harian dari Shopee, Tokopedia, TikTok Shop, dan Lazada, sampai laporan bulanan di Excel.</p>
+        </li>
+        <li class="reveal">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg></span>
+          <h3 data-i18n="svc3_title">Front End Development</h3>
+          <p data-i18n="svc3_desc">Website responsif dengan HTML, CSS, JavaScript, Tailwind, React, dan Laravel.</p>
+        </li>
+        <li class="reveal">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+          <h3 data-i18n="svc4_title">Alat web internal</h3>
+          <p data-i18n="svc4_desc">Alat kecil yang menghemat jam kerja: invoice, rekap, kalkulator HPP, dan dashboard.</p>
+        </li>
+      </ul>
+      <p class="svc-note reveal"><a class="link-arrow" href="#contact"><span data-i18n="svc_cta">Butuh salah satunya? Kirim pesan</span> <span aria-hidden="true">↓</span></a></p>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-side reveal">
+        <p class="eyebrow"><span data-i18n="sec_about_num">03</span> — <span data-i18n="sec_about_label">Tentang</span></p>
+        <h2 class="sec-title" data-i18n="about_title">Halo, saya Agung.</h2>
+        <figure class="portrait">
+          <img src="assets/hero-photo-1.webp" alt="Foto I Gusti Agung Ketut Agung" width="467" height="700" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="about-text reveal">
+        <p class="lead" data-i18n="about_p1">Saya bekerja di persimpangan dua dunia: administrasi bisnis dan pengembangan web.</p>
+        <p data-i18n="about_p2">Sehari-hari saya mengurus rekrutmen, data karyawan, absensi, dan penagihan di PT Arfadia Digital Indonesia, sambil membangun alat internal yang membuat pekerjaan itu lebih cepat.</p>
+        <p data-i18n="about_p3">Sebelumnya saya menyusun laporan omzet empat cabang toko online, mendampingi lebih dari 50 mitra di Amartha, dan membangun sistem pendukung keputusan gizi balita untuk Posyandu. Ujungnya sama: membuat data yang berantakan jadi keputusan yang bisa dipakai.</p>
+        <p class="pull" data-i18n="about_pull">Saya suka halaman yang tenang: ruang kosong yang cukup, tipografi yang jelas, dan tidak ada tombol yang membingungkan.</p>
+        <dl class="facts">
+          <div><dt data-i18n="fact_role_k">Peran</dt><dd data-i18n="fact_role_v">HR &amp; Admin Finance, Front End Developer</dd></div>
+          <div><dt data-i18n="fact_loc_k">Domisili</dt><dd>Jimbaran, Bali, Indonesia</dd></div>
+          <div><dt data-i18n="fact_edu_k">Pendidikan</dt><dd data-i18n="fact_edu_v">S1 Sistem Informasi, UPI YPTK Padang — IPK 3,68 (Cumlaude)</dd></div>
+          <div><dt data-i18n="fact_lang_k">Bahasa</dt><dd data-i18n="fact_lang_v">Indonesia, Inggris</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span data-i18n="sec_exp_num">04</span> — <span data-i18n="sec_exp_label">Pengalaman</span></p>
+        <h2 class="sec-title" data-i18n="exp_title">Riwayat kerja</h2>
+        <p class="sec-lede" data-i18n="exp_lede">Lima tahun terakhir, dari administrasi SDM sampai pengembangan sistem.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="t-when"><span class="t-date">Sep 2026 — <span data-i18n="now">sekarang</span></span><span class="t-badge" data-i18n="badge_hr">HR &amp; Finance</span></div>
+          <div class="t-what">
+            <h3>HR &amp; Admin Finance</h3>
+            <p class="t-org">PT. Arfadia Digital Indonesia</p>
+            <ul>
+              <li data-i18n="exp1_b1">Menjalankan rekrutmen: mengundang kandidat, mendampingi interview bersama user, dan mendokumentasikan hasilnya.</li>
+              <li data-i18n="exp1_b2">Melakukan perhitungan gaji karyawan dan mengelola data kehadiran serta data karyawan.</li>
+              <li data-i18n="exp1_b3">Merekap PKWT, memeriksa kontrak kerja, dan menangani pembuatan serta penagihan invoice.</li>
+              <li data-i18n="exp1_b4">Membangun web tools internal untuk mempermudah pekerjaan HR dan keuangan.</li>
+              <li data-i18n="exp1_b5">Berhasil merekrut anak magang dari luar negeri.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="t-when"><span class="t-date">Jan — Mar 2026</span><span class="t-badge" data-i18n="badge_ops">HR &amp; Ops</span></div>
+          <div class="t-what">
+            <h3>Staff SDM</h3>
+            <p class="t-org">King Corporation</p>
+            <ul>
+              <li data-i18n="exp2_b1">Mengelola dan merekap seluruh berkas karyawan aktif, termasuk pembaruan data personal.</li>
+              <li data-i18n="exp2_b2">Merekap data pelamar lewat aplikasi lowongan kerja, termasuk screening awal.</li>
+              <li data-i18n="exp2_b3">Menyusun jadwal interview, merekap absensi, dan menghitung jam lembur karyawan.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="t-when"><span class="t-date">Jul 2025 — <span data-i18n="now">sekarang</span></span><span class="t-badge" data-i18n="badge_fin">Keuangan</span></div>
+          <div class="t-what">
+            <h3 data-i18n="exp3_role">Admin Keuangan (Freelance)</h3>
+            <p class="t-org" data-i18n="exp3_org">Freelance</p>
+            <ul>
+              <li data-i18n="exp3_b1">Membuat laporan mingguan omzet Shopee, Tokopedia, TikTok Shop, dan Lazada untuk 4 cabang.</li>
+              <li data-i18n="exp3_b2">Menginput data penjualan per produk di keempat platform menggunakan Excel.</li>
+              <li data-i18n="exp3_b3">Menyusun laporan bulanan total omzet dan jumlah produk terjual per cabang.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="t-when"><span class="t-date">Jul 2023 — Jun 2025</span><span class="t-badge" data-i18n="badge_bp">Kemitraan</span></div>
+          <div class="t-what">
+            <h3>Business Partner</h3>
+            <p class="t-org">PT. Amartha Micro Fintek</p>
+            <ul>
+              <li data-i18n="exp4_b1">Mendampingi dan melayani lebih dari 50 mitra setiap hari.</li>
+              <li data-i18n="exp4_b2">Berhasil merekrut lebih dari 100 mitra baru selama masa kerja.</li>
+              <li data-i18n="exp4_b3">Terlibat dalam evaluasi kinerja mitra dan negosiasi kesepakatan yang saling menguntungkan.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="t-when"><span class="t-date">Mar — Jun 2022</span><span class="t-badge" data-i18n="badge_it">Sistem</span></div>
+          <div class="t-what">
+            <h3 data-i18n="exp5_role">Pengembang Sistem Pendukung Keputusan</h3>
+            <p class="t-org">Posyandu Kemboja VI</p>
+            <ul>
+              <li data-i18n="exp5_b1">Membangun sistem pendukung keputusan gizi balita berbasis web.</li>
+              <li data-i18n="exp5_b2">Mengelola data wali balita dan data balita: nama, umur, jenis kelamin, berat, dan tinggi badan.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="certs" id="certificates">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span data-i18n="sec_cert_num">05</span> — <span data-i18n="sec_cert_label">Kredensial</span></p>
+        <h2 class="sec-title" data-i18n="cert_title">Sertifikasi &amp; ijazah</h2>
+      </div>
+      <ul class="cert-grid">
+        <li class="reveal">
+          <span class="cert-tag" data-i18n="cert_tag_verified">Terverifikasi</span>
+          <h3>Coding Camp Laravel</h3>
+          <p class="cert-org">Harisenin.com (RISE)</p>
+          <p class="cert-desc" data-i18n="cert1_desc">Pelatihan intensif arsitektur MVC, PHP &amp; Laravel, relasi database MySQL, dan RESTful API.</p>
+          <a class="link-plain" href="assets/certificate-harisenin-laravel.pdf" target="_blank" rel="noopener"><span data-i18n="cert_open">Buka sertifikat</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="reveal">
+          <span class="cert-tag" data-i18n="cert_tag_certified">Tersertifikasi</span>
+          <h3>Intro to Software Engineering</h3>
+          <p class="cert-org">RevoU — CCSE 050126-01-1</p>
+          <p class="cert-desc" data-i18n="cert2_desc">Dasar software engineering, computational thinking, alur kerja aplikasi web, dan algoritma.</p>
+          <a class="link-plain" href="assets/certificate-revou-se.pdf" target="_blank" rel="noopener"><span data-i18n="cert_open">Buka sertifikat</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="reveal">
+          <span class="cert-tag" data-i18n="cert_tag_cumlaude">Cumlaude</span>
+          <h3 data-i18n="cert3_title">S1 Sistem Informasi (S.Kom)</h3>
+          <p class="cert-org">Universitas Putra Indonesia YPTK Padang</p>
+          <p class="cert-desc" data-i18n="cert3_desc">Lulus dengan IPK 3,68 (Cumlaude), penerima Beasiswa Prestasi, dan Juara Kelas semester 6, 2, dan 5.</p>
+          <a class="link-plain" href="assets/ijazah.jpg" target="_blank" rel="noopener"><span data-i18n="cert_open_ijazah">Buka ijazah</span> <span aria-hidden="true">↗</span></a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-inner reveal">
+        <p class="eyebrow eyebrow-light"><span data-i18n="sec_contact_num">06</span> — <span data-i18n="sec_contact_label">Kontak</span></p>
+        <h2 class="contact-title" data-i18n="contact_title">Mari bicara.</h2>
+        <p class="contact-desc" data-i18n="contact_desc">Terbuka untuk posisi penuh waktu di HR, finance, atau web development, dan untuk proyek freelance. Balasan biasanya di hari yang sama.</p>
+        <div class="contact-actions">
+          <a class="btn btn-light" href="https://wa.me/6289524254219?text=Halo%20Agung%2C%20saya%20mau%20bicara%20soal%20peluang%20kerja%20atau%20proyek." target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost-light" href="mailto:igustiagung00@gmail.com">igustiagung00@gmail.com</a>
+        </div>
+        <ul class="contact-facts">
+          <li><span data-i18n="contact_loc_k">Lokasi</span><strong>Jimbaran, Bali</strong></li>
+          <li><span data-i18n="contact_avail_k">Ketersediaan</span><strong data-i18n="contact_avail_v">Penuh waktu &amp; freelance</strong></li>
+          <li><span data-i18n="contact_social_k">Jejaring</span><strong><a href="https://linkedin.com/in/i-gusti-agung-ketut-agung-160415269" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/IgustiAgung0512" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/gusti_agung29" target="_blank" rel="noopener">Instagram</a></strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-name">I Gusti Agung Ketut Agung</p>
+    <p class="foot-meta"><span data-i18n="foot_note">Dibuat sendiri dengan HTML, CSS, dan JavaScript.</span> <span>© <span id="year">2026</span></span></p>
+    <a class="foot-top" href="#top"><span data-i18n="foot_top">Kembali ke atas</span> <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
-
-    </html>
+</html>
